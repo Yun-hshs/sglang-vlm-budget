@@ -5,7 +5,7 @@
 | 阶段 | 交付范围 | 当前状态 |
 |---|---|---|
 | **[阶段 1 · 基础作业](02-Multimodal/phase1-assistant/README.md)** | 数据清洗、LoRA 训练与消融、多模态推理、交互 Demo、实验报告 | 已实测并发布，课程 PR 待确认 |
-| [阶段 2 · 探索优化](02-Multimodal/phase2-sglang/README.md) | SGLang 部署与视觉 Token 预算研究 | 保留原型、实验方案和研究稿，GPU 实验未运行 |
+| [阶段 2 · Hybrid](02-Multimodal/phase2-sglang/README.md) | SGLang 多模态服务、视觉 Token 预算、缓存和调度 | 已完成单卡部署及小规模 ChartQA 对照，完整实验矩阵待运行 |
 
 [课程报告](02-Multimodal/phase1-assistant/reports/final-report.md) · [在线 Demo](https://dc9fa8a96886798c5a.gradio.live) · [一键启动与复现](02-Multimodal/phase1-assistant/docs/DEMO.md) · [课程提交说明](02-Multimodal/SUBMISSION.md)
 
@@ -26,9 +26,9 @@
 ```text
 02-Multimodal/
 ├── phase1-assistant/   基础作业代码、部署指南与已验证结果
-├── phase2-sglang/      探索优化的原型、计划与研究材料
+├── phase2-sglang/      Hybrid 服务、研究代码与实测记录
 ├── course-delivery/   匿名报告模板与课程 PR 草稿
 └── SUBMISSION.md      2026 方向 02 提交规则与证据索引
 ```
 
-正式课程交付引用 [phase1-v1.0.0 固定版本](https://github.com/Yun-hshs/sglang-vlm-budget/tree/phase1-v1.0.0)。在线 Demo 为临时分享地址，过期后可按部署指南重启。
+正式课程交付引用 [phase1-v1.0.0 固定版本](https://github.com/Yun-hshs/sglang-vlm-budget/tree/phase1-v1.0.0)。阶段 1 Demo 使用临时分享地址。阶段 2 的固定 HTTPS 入口和逐文件索引见 [Hybrid 文档](02-Multimodal/phase2-sglang/STRUCTURE.md)。

@@ -53,6 +53,12 @@ PYTHONPATH="$PWD/.runtime:$PWD" python3.12 -m deployment.smoke_requests \
 
 从其他机器调用 API 可以建立 SSH 转发，例如 `ssh -N -L 30000:127.0.0.1:30000 -p SSH_PORT user@gpu-host`。读取服务端 trace 的验收脚本在服务主机运行。阶段 1 Gradio 进程可按其[部署说明](../../phase1-assistant/docs/DEMO.md)独立启动。
 
+## 新环境验收顺序
+
+1. 记录模型 revision、依赖锁、启动参数和 GPU 环境。先运行 CPU 测试，再用单图和双图请求核对流式输出、实际视觉 Token 与 API usage。
+2. 按任务冻结样本和图像哈希。多轮、OCR、图表和异常输入分开验收，从单并发起步，保留失败、OOM 和输出截断。
+3. 分开记录缓存状态与实际命中。报告 GPU 设备级显存时附采样周期和空载基线，原始日志、汇总和图表保留在各自运行目录。
+
 ## 计数口径
 
 观测代码只针对带 `stage2-mm-` 请求 ID 的静态图请求，记录 Qwen-VL 服务端处理器返回的 `image_grid_thw`、`spatial_merge_size`、图像占位符偏移、实际 `<|image_pad|>` 数量和完整输入 ID 数。按 `t × (h / merge) × (w / merge)` 计算每张图的合并后 Token，并用含首尾端点的占位符区间和实际占位符数交叉验证。OpenAI API 的 `usage.prompt_tokens` 单列核对，它包含图像和文本等完整输入。原始观测文件默认写入本机 `results/server/vision.jsonl`。JSON 中的客户端耗时来自两次独立请求，首个图像请求可能包含运行时编译开销，正式性能比较仍需预热和重复测量。[SGLang 0.5.23 的 Qwen-VL 处理器](https://github.com/sgl-project/sglang/blob/v0.5.23/python/sglang/srt/multimodal/processors/qwen_vl.py)

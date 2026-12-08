@@ -6,9 +6,16 @@
 
 [试用 Hybrid](https://lethargic-aeration-elevate.ngrok-free.dev/) · [部署与验收](reports/VISUAL_CHAT_MVP.md) · [调度实测](reports/CHARTQA_PREFILL_SIGNALS.md) · [实验索引](results/STATUS.md) · [阶段 1 作业](../phase1-assistant/README.md)
 
-## 目录
+## 从哪里开始
 
-`frontend/` 界面；`api/` 流式客户端；`preprocessing/` 图像预算；`benchmark/` 请求与显存采样；`evaluation/` EM、VQA consensus、ANLS；`analysis/` 分位数与图表；`configs/` 配置和依赖版本；`deployment/` 固定版本服务启动与冒烟；`scripts/` 部署复现；`tests/` CPU 测试；`reports/` 报告与验收记录；`slides/` 答辩源材料。
+| 目标 | 入口 |
+|---|---|
+| 部署 Hybrid | [部署与验收](reports/VISUAL_CHAT_MVP.md) · [服务管理脚本](scripts/visual_chat_stack.sh) |
+| 复现 ChartQA 实验 | [按实验找配置、报告和原始记录](STRUCTURE.md#实验报告与归档) |
+| 运行本地开发或通用基准 | 下方的 Gradio、数据准备及正式预算实验 |
+| 准备答辩 | [答辩材料与当前汇报要点](slides/README.md) |
+
+[阶段 2 逐文件索引](STRUCTURE.md)
 
 ## 实验客户端与 Gradio
 
