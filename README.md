@@ -31,4 +31,4 @@
 └── SUBMISSION.md      2026 方向 02 提交规则与证据索引
 ```
 
-正式课程交付引用 [phase1-v1.0.0 固定版本](https://github.com/Yun-hshs/sglang-vlm-budget/tree/phase1-v1.0.0)。阶段 1 Demo 使用临时分享地址。阶段 2 的固定 HTTPS 入口和逐文件索引见 [Hybrid 文档](02-Multimodal/phase2-sglang/STRUCTURE.md)。
+正式课程交付引用 [phase1-v1.0.0 固定版本](https://github.com/Yun-hshs/sglang-vlm-budget/tree/phase1-v1.0.0)。阶段 1 Demo 使用临时分享地址。阶段 2 的固定 HTTPS 入口、视觉 Token 预算和代价感知调度实测见 [Hybrid 项目首页](02-Multimodal/phase2-sglang/README.md)。

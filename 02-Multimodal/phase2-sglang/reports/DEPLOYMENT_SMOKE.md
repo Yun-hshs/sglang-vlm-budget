@@ -11,7 +11,7 @@
 
 两张图的服务端网格均为 `[1, 78, 138]`，空间合并系数为 2，单图计算为 `1 × 39 × 69 = 2,691`。单图的占位符区间为 `[15, 2705]`，双图额外区间为 `[2708, 5398]`，下标从 0 开始且包含首尾。每个区间的长度和实际图像占位符数量均为 2,691。服务端处理器的输入 ID 总数与 API 的 `prompt_tokens` 逐请求相等。[逐请求 JSON 记录](deployment-smoke.json)
 
-结束后，阶段 2 的 `/health`、阶段 1 Gradio 的本机和公开 `/config` 均返回 HTTP 200。两张 GPU 的进程归属分别为阶段 1（GPU 0）和 SGLang（GPU 1）。本次范围为部署和两条功能请求，正式视觉预算、并发与质量评估登记为待运行。[阶段 1 Gradio Demo](https://dc9fa8a96886798c5a.gradio.live) · [实验状态](../results/STATUS.md)
+结束后，阶段 2 的 `/health`、阶段 1 Gradio 的本机和公开 `/config` 均返回 HTTP 200。两张 GPU 的进程归属分别为阶段 1（GPU 0）和 SGLang（GPU 1）。本次范围为部署和两条功能请求，正式视觉预算、并发与质量评估登记为待运行。[阶段 1 Gradio Demo](https://dc9fa8a96886798c5a.gradio.live) · [实验登记表](../results/experiment_register.csv)
 
 ## 部署与复现
 
