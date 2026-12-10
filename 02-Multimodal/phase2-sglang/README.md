@@ -2,7 +2,7 @@
 
 Hybrid 在单张 RTX 5090 上用 SGLang 运行 Qwen2.5-VL-7B-Instruct，支持登录、用户会话隔离、多图追问和流式回答。阶段 2 研究两个问题：一个请求需要看多少图像细节，多个请求同时到达时谁先执行。
 
-[在线演示](https://hybrid.hybrid-visual-assistant.workers.dev/login) · [部署与启动](reports/VISUAL_CHAT_MVP.md) · [答辩 PPT](slides/output/hybrid-course-defense.pptx) · [阶段 1 基础作业](../phase1-assistant/README.md)
+[在线演示](https://hybrid.hybrid-visual-assistant.workers.dev/login) · [部署与启动](reports/VISUAL_CHAT_MVP.md) · [10 页答辩 PPT](slides/output/Hybrid-学术答辩.pptx) · [阶段 1 基础作业](../phase1-assistant/README.md)
 
 ## 视觉 Token 预算
 
@@ -32,4 +32,4 @@ Hybrid 在单张 RTX 5090 上用 SGLang 运行 Qwen2.5-VL-7B-Instruct，支持�
 | 在线服务与调度 | `frontend/`、`deployment/` |
 | 复现实验 | `configs/` 保存参数，`benchmark/` 回放请求，`scripts/` 提供启动入口 |
 | 核查数据 | `reports/` 保存各次实测报告与逐请求归档，[实验登记表](results/experiment_register.csv) 标注运行状态 |
-| 答辩材料 | [一页汇报](slides/PHASE2_DEFENSE_ONE_PAGE.md)、[完整 PPT](slides/output/hybrid-course-defense.pptx) |
+| 答辩材料 | [一页汇报](slides/PHASE2_DEFENSE_ONE_PAGE.md)、[10 页答辩 PPT](slides/output/Hybrid-学术答辩.pptx) |
